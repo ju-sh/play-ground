@@ -1,5 +1,7 @@
 #+TITLE: Rust
 
+ - [[./borrow_valid-but-incorrect.rs][borrow_valid-but-incorrect.rs]]:
+   Valid but incorrect borrow
  - [[./traits.rs][traits.rs]]: Traits in rust
  - [[./list.rs][list.rs]]: 'list type' via enum
  - [[./aoc2019/][aoc2019]]: solutions to first couple of problems from AOC 2019
