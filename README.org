@@ -1,9 +1,11 @@
 #+TITLE: README
 
- - ai-ml: AI-ML scripts and stuff
- - apl: APL programs
- - c: C programs
- - nusmv: NuSMV model checker
- - beluga: Beluga prover
- - others: Programs in other languages
+ - APL
+ - Beluga (prover)
+ - C
+ - NuSMV (model checker)
+ - Rust
+
+ - Others: Programs in other languages
+ - AI-ML: AI-ML scripts and stuff
 

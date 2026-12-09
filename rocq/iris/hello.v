@@ -65,8 +65,9 @@ Section proofs.
       + iApply "HP".
       + iApply "HQ".
     - iIntros "H".
-
-    (* exercise *)
+      rewrite -bi.wand_curry.
+      iIntros "HP HQ".
+      by iApply ("H" with "[HP] [HQ]").
   Qed.
 End proofs.
 
