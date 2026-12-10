@@ -3,7 +3,9 @@
  - APL
  - Beluga (prover)
  - C
+ - Java
  - NuSMV (model checker)
+ - Rocq
  - Rust
 
  - Others: Programs in other languages
